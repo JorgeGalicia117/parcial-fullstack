@@ -20,7 +20,7 @@ pool.connect()
   .then(() => console.log('Conectado a PostgreSQL 🔥'))
   .catch(err => console.log('Error PostgreSQL:', err.message));
 
-// 🔐 LOGIN
+
 app.post('/login', async (req, res) => {
   const { correo, password } = req.body;
 
